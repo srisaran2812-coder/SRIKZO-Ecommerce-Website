@@ -46,11 +46,7 @@ SRIKZO is a full-stack e-commerce application where users can explore products, 
 - JWT Authentication
 
 **Database**
-- MySQL
-
-## Project Screenshots
-
-Screenshots will be added here.
+- MySQl
 
 ## Author
 
