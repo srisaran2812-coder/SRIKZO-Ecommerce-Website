@@ -1,16 +1,61 @@
-# React + Vite
+# SRIKZO – E-Commerce Website
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+A modern multi-category e-commerce website built using React, Node.js, Express.js, and MySQL.
 
-Currently, two official plugins are available:
+## About the Project
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+SRIKZO is a full-stack e-commerce application where users can explore products, add items to their cart, and place orders. It also provides an admin panel to manage products and customer orders.
 
-## React Compiler
+## Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+### User Features
+- User Registration and Login
+- Browse Multiple Product Categories
+- Search and Filter Products
+- Add Products to Cart
+- Place Orders
+- View My Orders
+- Track Order Status
 
-## Expanding the Oxlint configuration
+### Admin Features
+- Admin Login
+- Add New Products
+- Edit Products
+- Delete Products
+- Manage Customer Orders
+- Update Order Status
+- Manage Product Stock
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+## Categories
+- Fashion
+- Electronics
+- Beauty
+- Home
+
+## Technologies Used
+
+**Frontend**
+- React.js
+- Bootstrap
+- CSS
+- Vite
+
+**Backend**
+- Node.js
+- Express.js
+- JWT Authentication
+
+**Database**
+- MySQL
+
+## Project Screenshots
+
+Screenshots will be added here.
+
+## Author
+
+**Sri Saran**
+
+## Project Name
+
+SRIKZO – E-Commerce Website
